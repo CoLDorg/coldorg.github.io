@@ -8,7 +8,7 @@ The website will work as a tracker of the club's activities and will constantly 
 - A medium for new members to join
 - A display board of the projects taken up by the club
 - A display board of the events conducted/to be conducted by the club.
-- Services being offered by the club in fields such as basic programming, web dev, app development etc
+- Services being offered by the club in fields such as basic programming, web development, app development etc
 - Brief info about the core members of the club, i.e the core committee
 - Basic contact information of the club
 
